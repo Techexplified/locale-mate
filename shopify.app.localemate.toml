@@ -26,3 +26,9 @@ redirect_urls = [
   "https://locale-mate.vercel.app/auth/shopify/callback",
   "https://locale-mate.vercel.app/api/auth/callback"
 ]
+
+[network_access]
+allowed_sources = [
+  "https://shopify-localemate.onrender.com",
+  "https://translate.google.com"
+]
